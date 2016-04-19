@@ -1,0 +1,2 @@
+- Subtitle files, also translated
+- Waveform display of audio recordings
