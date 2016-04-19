@@ -24,3 +24,6 @@
 1. Bibliography
 
 1. Contact Information
+  - Contact
+  - Office Hours
+  - Opening Times / Access
