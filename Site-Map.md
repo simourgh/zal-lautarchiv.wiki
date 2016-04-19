@@ -1,10 +1,5 @@
 # Site Map
 
-Key
-- "st": static page
-- "mx": mixed, static page with dynamic parts
-- "dy": dynamic/database
-
     st   Frontpage (Text "short description")
          |
     st   +--- Inventories (List, Overview, Text "Bestände und Erschließung")
@@ -26,3 +21,9 @@ Key
     dy   +--- Bibliography
          |
     st   +--- Contact Information
+    
+
+Key
+- "st": static page
+- "mx": mixed, static page with dynamic parts
+- "dy": dynamic/database
