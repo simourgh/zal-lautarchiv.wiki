@@ -7,6 +7,10 @@
 1. Examples
    Descriptions of Example Objects
 
+1. Database Introduction
+  - Contents / Concept
+  - Technology
+
 1. Background
   - "Ausführliche Selbstdarstellung"
   - "Bestände und Erschließung"
