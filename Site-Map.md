@@ -12,11 +12,12 @@
          |    |
     dy   |    +--- [[ Project Category ]]
          |
-    st   +--- History ("Ausführliche Selbstdarstellung")
+    st   +--- About ("Ausführliche Selbstdarstellung")
          |    |
     st   |    +--- "Geschichte und Perspektive"
     st   |    +--- "Chronologie. Lautarchiv in Kabinette des Wissens"
     st   |    +--- "Picture Policy"
+    st   |    +--- "Nutzungsrechte"
          |
     dy   +--- Bibliography
          |
