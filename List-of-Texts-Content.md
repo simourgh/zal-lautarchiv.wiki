@@ -17,6 +17,7 @@
   - "Geschichte und Perspektive"
   - "Chronologie. Lautarchiv in Kabinette des Wissens"
   - Picture Policy
+  - Data Policy
 
 1. Project Descriptions
    externe Projekte, die mit dem Material arbeiten
