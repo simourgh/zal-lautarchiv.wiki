@@ -18,6 +18,7 @@
     st   |    +--- "Chronologie. Lautarchiv in Kabinette des Wissens"
     st   |    +--- "Picture Policy"
     st   |    +--- "Nutzungsrechte und Kulturethik"
+    st   |    +--- "Medienecho"
          |
     dy   +--- Bibliography
          |
