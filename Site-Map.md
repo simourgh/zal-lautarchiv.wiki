@@ -17,7 +17,7 @@
     st   |    +--- "Geschichte und Perspektive"
     st   |    +--- "Chronologie. Lautarchiv in Kabinette des Wissens"
     st   |    +--- "Picture Policy"
-    st   |    +--- "Nutzungsrechte"
+    st   |    +--- "Nutzungsrechte und Kulturethik"
          |
     dy   +--- Bibliography
          |
