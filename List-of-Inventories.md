@@ -1,4 +1,4 @@
-# List of Inventories ("Bestände")
+> [Wiki](Home) ▸ [[Editorial Content]] ▸ **List of Inventories ("Bestände")**
 
 * pk phonographische komission - aufnahmen nichtdeutscher dialekte und sprachen, vorwiegend in internierungslagern für kriegsgefangene wwI
 * stimmen berühmter persönlichkeiten
