@@ -1,3 +1,5 @@
+> [Wiki](Home) ▸ [[Content]] ▸ **Notes**
+
 - Inventories
 - Groups of Languages
 - Maps
