@@ -1,3 +1,5 @@
+> [Wiki](Home) ▸ [[Editorial Content]] ▸ **List of Texts**
+
 1. Frontpage
   - short description/introduction text, 2 sentences
 
