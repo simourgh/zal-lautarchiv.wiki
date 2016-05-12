@@ -1,4 +1,4 @@
-> [Wiki](Home) ▸ [[Content]] ▸ **Notes**
+> [Wiki](Home) ▸ [[Content]] ▸ **Base elements of the website**
 
 - Inventories
 - Groups of Languages
