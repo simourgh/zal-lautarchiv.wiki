@@ -1,0 +1,2 @@
+- [[List of Inventories]]
+- [[List of Texts Content]]
